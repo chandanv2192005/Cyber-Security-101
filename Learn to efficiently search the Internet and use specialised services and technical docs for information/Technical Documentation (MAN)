@@ -7,7 +7,7 @@ When you're troubleshooting unexpected behaviour or trying to understand how to 
  
 Linux Man Pages
 Have you ever come across a command-line tool or command that you're not familiar with? Linux MANual pages have got your back. These pages serve as documentation that you can read within your terminal about any command on Linux, and a majority of cybersecurity tooling 
-
+ 
 To view the manual page, run man <command>. For example:
 
 
