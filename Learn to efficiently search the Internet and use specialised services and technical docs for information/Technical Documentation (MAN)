@@ -11,7 +11,7 @@ Have you ever come across a command-line tool or command that you're not familia
 To view the manual page, run man <command>. For example:
 
 
-A Snippet of the MAN page of "nc"
+A Snippet of the MAN page of "nc" 
 user@thm$ man nc
 NC
                                                                                   
